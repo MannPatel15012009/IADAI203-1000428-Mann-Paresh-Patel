@@ -79,10 +79,10 @@ Two written peer suggestions were gathered via Google Forms / structured feedbac
 ---
 
 ## 7. Screenshots (v1 vs. v2)
-- `screenshots/v1-home.png` & `screenshots/v2-home.png`
-- `screenshots/v1-missions-proof.png` & `screenshots/v2-missions-proof.png`
-- `screenshots/v1-ar-growers.png` & `screenshots/v2-ar-growers.png`
-- `screenshots/v1-squad-vault.png` & `screenshots/v2-squad-vault.png`
+<img width="418" height="680" alt="Screenshot 2026-12-23 182541" src="https://github.com/user-attachments/assets/9707aa9d-b0e8-4d89-afc6-4f9edabfde4e" />
+<img width="193" height="204" alt="Screenshot 2026-12-23 183508" src="https://github.com/user-attachments/assets/228dd769-471f-4c00-af8e-e9d62bca5a21" />
+<img width="403" height="494" alt="Screenshot 2026-12-23 182143" src="https://github.com/user-attachments/assets/8e9db159-5d9a-4ae4-8a71-e134328062e3" />
+<img width="419" height="651" alt="Screenshot 2026-12-23 182521" src="https://github.com/user-attachments/assets/2deb8895-8265-48af-bed4-29359bb1d188" />
 
 ---
 
